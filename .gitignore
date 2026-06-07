@@ -1,0 +1,19 @@
+## .NET / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+## Secrets & local settings
+appsettings.Development.json
+secrets.json
+
+## OS
+.DS_Store
+Thumbs.db
